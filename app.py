@@ -1,21 +1,3 @@
-"""
-KisanAI — Crop Disease Detector for Indian Farmers
------------------------------------------------------
-A Streamlit app that lets a farmer upload a photo of a crop leaf and
-receive an AI-generated disease diagnosis, translated into one of
-several Indian languages, with an optional spoken audio version.
-
-Pipeline:
-1. Image is analyzed with AWS Rekognition + pixel-level color heuristics
-   (see disease_detector.py) to identify likely disease signals.
-2. The diagnosis and recommendation are translated into the selected
-   language (see translator.py).
-3. The translated result can optionally be read aloud (see tts_engine.py).
-
-AWS credentials are read from environment variables via python-dotenv
-(see disease_detector.py) and are never hardcoded in source.
-"""
-
 import streamlit as st
 from PIL import Image
 import io
